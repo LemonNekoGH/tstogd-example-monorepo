@@ -1,11 +1,11 @@
-# tstogd external package monorepo
+# tstogd shared package monorepo
 
-This minimal pnpm workspace demonstrates a Godot application importing a
-TypeScript source package from the same monorepo.
+This pnpm workspace shows how a Godot application uses a shared tstogd package.
+The same package layout works after the package is published and installed from
+a registry.
 
-The sample installs tstogd from the fork's
-`demo/external-package-sources` branch, which contains the prebuilt package for
-this temporary Git dependency. Run:
+The sample installs tstogd from the fork's prebuilt
+`demo/external-package-sources` branch. Run:
 
 ```sh
 mise trust
@@ -14,17 +14,22 @@ pnpm install
 pnpm verify
 ```
 
-`@tstogd-example/game` imports `@tstogd-example/shared` normally. There is no
-list of package source files in `tstogd.json`: tstogd follows the runtime import
-graph through the package's `exports` entry.
+`@tstogd-example/shared` has `"lib": true` in its `tstogd.json`. Its build
+writes the complete GDScript package to `packages/shared/scripts/`. Internal
+imports use relative `preload()` paths, so the package can move without changes.
 
-The conversion writes the application script to `packages/game/scripts/` and
-the reachable package scripts to:
+`@tstogd-example/game` declares the shared package as a normal npm dependency.
+tstogd discovers that dependency and links the complete package into:
 
 ```text
-packages/game/.tstogd_modules/@tstogd-example/shared/1.0.0/src/
+packages/game/tstogd_modules/@tstogd-example/shared/
 ```
 
-`packages/game/scripts/Main.gd` preloads the staged `index.gd`, which in turn
-preloads `answer.gd`. The original TypeScript files remain in the workspace
-package and are never copied into the Godot project.
+The application script in `packages/game/scripts/Main.gd` preloads the linked
+package script. Godot scans the full linked package and resolves its UID files.
+The shared package build runs first because applications consume generated
+package files; they do not convert dependency sources.
+
+`pnpm verify` converts both packages, checks their TypeScript, and runs the
+application in headless Godot. The runtime check must print
+`Shared package runtime result: 42.0`.

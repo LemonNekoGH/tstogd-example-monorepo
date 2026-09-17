@@ -1,4 +1,7 @@
 node_modules/
-packages/game/.tstogd_modules/
+packages/*/node_modules/
+packages/*/.godot/
+packages/*/_gdtots/
 packages/game/scripts/
-packages/game/src/_typings/
+packages/game/tstogd_modules/
+packages/*/src/_typings/

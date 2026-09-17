@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "convert": "tstogd convert --no-check"
+    "convert": "tstogd convert --no-check",
+    "typecheck": "tsc -p tsconfig.json"
   },
   "dependencies": {
     "@tstogd-example/shared": "workspace:*"

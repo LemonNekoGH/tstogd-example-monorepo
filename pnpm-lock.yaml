@@ -13,7 +13,7 @@ importers:
         version: 5.9.3
       typescript-to-gdscript:
         specifier: github:LemonNekoGH/typescript-to-gdscript#demo/external-package-sources
-        version: https://codeload.github.com/LemonNekoGH/typescript-to-gdscript/tar.gz/da2f48afbdb571e6db82f724f9af8ff3b477ac80(typescript@5.9.3)
+        version: https://codeload.github.com/LemonNekoGH/typescript-to-gdscript/tar.gz/575b2cda09d5e4b1129a4a0cf9cd18d381b280bc(typescript@5.9.3)
 
   packages/game:
     dependencies:
@@ -96,8 +96,8 @@ packages:
   tree-sitter@0.22.4:
     resolution: {integrity: sha512-usbHZP9/oxNsUY65MQUsduGRqDHQOou1cagUSwjhoSYAmSahjQDAVsh9s+SlZkn8X8+O1FULRGwHu7AFP3kjzg==}
 
-  typescript-to-gdscript@https://codeload.github.com/LemonNekoGH/typescript-to-gdscript/tar.gz/da2f48afbdb571e6db82f724f9af8ff3b477ac80:
-    resolution: {gitHosted: true, integrity: sha512-Vg5GZHFOLBEB2MIgsR/hW2aYKECCmvqpmWb5XFYzPG0BjMWYiepmi+B5iWqo1MVdCj6ItW8e7HIR110cMABccA==, tarball: https://codeload.github.com/LemonNekoGH/typescript-to-gdscript/tar.gz/da2f48afbdb571e6db82f724f9af8ff3b477ac80}
+  typescript-to-gdscript@https://codeload.github.com/LemonNekoGH/typescript-to-gdscript/tar.gz/575b2cda09d5e4b1129a4a0cf9cd18d381b280bc:
+    resolution: {gitHosted: true, integrity: sha512-+eUpHZOfrBWjrVsGy2VVkMeUH2OC+trV+oTNLuSLAue7rXAxkUC6ClEZl/iyR1gb6MqgWDhiWafNdXtge79VOQ==, tarball: https://codeload.github.com/LemonNekoGH/typescript-to-gdscript/tar.gz/575b2cda09d5e4b1129a4a0cf9cd18d381b280bc}
     version: 0.1.2
     engines: {node: '>=22'}
     hasBin: true
@@ -169,7 +169,7 @@ snapshots:
       node-addon-api: 8.9.2
       node-gyp-build: 4.8.4
 
-  typescript-to-gdscript@https://codeload.github.com/LemonNekoGH/typescript-to-gdscript/tar.gz/da2f48afbdb571e6db82f724f9af8ff3b477ac80(typescript@5.9.3):
+  typescript-to-gdscript@https://codeload.github.com/LemonNekoGH/typescript-to-gdscript/tar.gz/575b2cda09d5e4b1129a4a0cf9cd18d381b280bc(typescript@5.9.3):
     dependencies:
       chokidar: 4.0.3
       commander: 13.1.0

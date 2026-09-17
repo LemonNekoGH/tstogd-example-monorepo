@@ -3,9 +3,10 @@
   "private": true,
   "packageManager": "pnpm@11.21.0",
   "scripts": {
-    "convert": "pnpm --filter @tstogd-example/game run convert",
-    "typecheck": "pnpm --filter @tstogd-example/game exec tsc -p tsconfig.json",
-    "verify": "pnpm convert && pnpm typecheck"
+    "convert": "pnpm --filter @tstogd-example/shared run convert && pnpm --filter @tstogd-example/game run convert",
+    "typecheck": "pnpm -r --if-present run typecheck",
+    "test:runtime": "godot --headless --path packages/game --script res://test_runtime.gd",
+    "verify": "pnpm convert && pnpm typecheck && pnpm test:runtime"
   },
   "devDependencies": {
     "typescript": "^5.9.0",

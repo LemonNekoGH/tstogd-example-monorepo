@@ -1,0 +1,8 @@
+{
+  "lib": true,
+  "tsDir": "src",
+  "gdDir": "scripts",
+  "typingsDir": "_gdtots",
+  "tsconfig": "tsconfig.json",
+  "disableGodotLint": true
+}
