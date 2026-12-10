@@ -4,8 +4,10 @@ This pnpm workspace shows how a Godot application uses a shared tstogd package.
 The same package layout works after the package is published and installed from
 a registry.
 
-The sample installs tstogd from the fork's prebuilt
-`demo/external-package-sources` branch. Run:
+The sample installs the official `typescript-to-gdscript` package from npm.
+Its CLI is `tstogd`. See the [upstream shared package guide](https://github.com/nnn3d/typescript-to-gdscript/blob/v0.1.15/site/src/content/docs/guide/shared-packages.md).
+
+To install the tools and verify the demo, run the following commands.
 
 ```sh
 mise trust
