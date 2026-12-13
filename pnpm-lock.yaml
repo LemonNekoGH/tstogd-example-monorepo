@@ -12,8 +12,8 @@ importers:
         specifier: ^5.9.0
         version: 5.9.3
       typescript-to-gdscript:
-        specifier: github:LemonNekoGH/typescript-to-gdscript#demo/external-package-sources
-        version: https://codeload.github.com/LemonNekoGH/typescript-to-gdscript/tar.gz/575b2cda09d5e4b1129a4a0cf9cd18d381b280bc(typescript@5.9.3)
+        specifier: 0.1.15
+        version: 0.1.15(typescript@5.9.3)
 
   packages/game:
     dependencies:
@@ -44,6 +44,7 @@ packages:
   glob@13.0.6:
     resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   lru-cache@11.5.2:
     resolution: {integrity: sha512-4pfM1Ff0x50o0tQwb5ucw/RzNyD0/YJME6IVcStalZuMWxdt3sR3huStTtxz4PUmvZfRguvDejasvQ2kifR11g==}
@@ -96,13 +97,12 @@ packages:
   tree-sitter@0.22.4:
     resolution: {integrity: sha512-usbHZP9/oxNsUY65MQUsduGRqDHQOou1cagUSwjhoSYAmSahjQDAVsh9s+SlZkn8X8+O1FULRGwHu7AFP3kjzg==}
 
-  typescript-to-gdscript@https://codeload.github.com/LemonNekoGH/typescript-to-gdscript/tar.gz/575b2cda09d5e4b1129a4a0cf9cd18d381b280bc:
-    resolution: {gitHosted: true, integrity: sha512-+eUpHZOfrBWjrVsGy2VVkMeUH2OC+trV+oTNLuSLAue7rXAxkUC6ClEZl/iyR1gb6MqgWDhiWafNdXtge79VOQ==, tarball: https://codeload.github.com/LemonNekoGH/typescript-to-gdscript/tar.gz/575b2cda09d5e4b1129a4a0cf9cd18d381b280bc}
-    version: 0.1.2
+  typescript-to-gdscript@0.1.15:
+    resolution: {integrity: sha512-67l5wBCp3jYVrHfPzFpTYRBwfDIqofbYhlUaJIei43NR9z579oCmPayeY3qBMbycZUdV9AcpfvGWEgfcMdSK/Q==}
     engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
-      typescript: '>=5.5.0'
+      typescript: '>=5.5.0 <6'
 
   typescript@5.9.3:
     resolution: {integrity: sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==}
@@ -169,7 +169,7 @@ snapshots:
       node-addon-api: 8.9.2
       node-gyp-build: 4.8.4
 
-  typescript-to-gdscript@https://codeload.github.com/LemonNekoGH/typescript-to-gdscript/tar.gz/575b2cda09d5e4b1129a4a0cf9cd18d381b280bc(typescript@5.9.3):
+  typescript-to-gdscript@0.1.15(typescript@5.9.3):
     dependencies:
       chokidar: 4.0.3
       commander: 13.1.0

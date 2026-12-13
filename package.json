@@ -10,6 +10,6 @@
   },
   "devDependencies": {
     "typescript": "^5.9.0",
-    "typescript-to-gdscript": "github:LemonNekoGH/typescript-to-gdscript#demo/external-package-sources"
+    "typescript-to-gdscript": "0.1.15"
   }
 }
